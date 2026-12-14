@@ -1,0 +1,13 @@
+{
+  "domain": "ha_remote",
+  "name": "HA Remote",
+  "version": "0.4.0-alpha.6.3",
+  "config_flow": true,
+  "single_config_entry": true,
+  "documentation": "https://github.com/askhilko/ha-remote",
+  "issue_tracker": "https://github.com/askhilko/ha-remote/issues",
+  "codeowners": ["@askhilko"],
+  "dependencies": ["http", "diagnostics"],
+  "requirements": ["snitun==0.47.0"],
+  "iot_class": "cloud_push"
+}

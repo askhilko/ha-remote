@@ -1,0 +1,52 @@
+{
+  "title": "HA Remote",
+  "config": {
+    "step": {
+      "user": {
+        "title": "HA Remote",
+        "description": "Enter your invitation code. This makes Home Assistant accessible from the internet through pilot.voxcortex.ru. Enable two-factor authentication first.",
+        "data": {
+          "code": "Activation code"
+        }
+      },
+      "reauth_confirm": {
+        "title": "HA Remote",
+        "description": "Connect Home Assistant using an activation code.",
+        "data": {
+          "code": "Activation code"
+        }
+      }
+    },
+    "error": {
+      "invalid_server": "Enter an HTTPS service address.",
+      "invalid_auth": "Invalid code or access revoked.",
+      "cannot_connect": "Service unavailable. Try again.",
+      "preview_not_provisioned": "The local preview has not been provisioned.",
+      "unsupported_server": "Unsupported service version.",
+      "invalid_response": "Invalid service response."
+    },
+    "abort": {
+      "already_configured": "Already configured.",
+      "unsupported_core": "This Home Assistant version has not been verified.",
+      "reauth_successful": "Authentication updated."
+    },
+    "create_entry": {
+      "linked": "Your remote address\n\n[{url}]({url})\n\nAllow up to a minute to connect. The link is also available in HA Remote settings."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "enabled": "Enable remote access"
+        }
+      },
+      "linked": {
+        "description": "Your remote address\n\n[{url}]({url})",
+        "data": {
+          "enabled": "Enable remote access"
+        }
+      }
+    }
+  }
+}

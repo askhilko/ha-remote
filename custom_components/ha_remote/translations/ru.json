@@ -1,0 +1,52 @@
+{
+  "title": "HA Remote",
+  "config": {
+    "step": {
+      "user": {
+        "title": "HA Remote",
+        "description": "Введите код из приглашения. После подключения ваш Home Assistant станет доступен из интернета через pilot.voxcortex.ru. Убедитесь, что включили двухфакторную аутентификацию.",
+        "data": {
+          "code": "Код привязки"
+        }
+      },
+      "reauth_confirm": {
+        "title": "HA Remote",
+        "description": "Подключите Home Assistant с помощью кода привязки.",
+        "data": {
+          "code": "Код привязки"
+        }
+      }
+    },
+    "error": {
+      "invalid_server": "Укажите HTTPS-адрес сервиса.",
+      "invalid_auth": "Код недействителен или доступ отозван.",
+      "cannot_connect": "Сервис недоступен. Повторите попытку.",
+      "preview_not_provisioned": "Локальный стенд ещё не подготовлен.",
+      "unsupported_server": "Несовместимая версия сервиса.",
+      "invalid_response": "Сервис вернул некорректный ответ."
+    },
+    "abort": {
+      "already_configured": "Подключение уже настроено.",
+      "unsupported_core": "Эта версия Home Assistant пока не проверена.",
+      "reauth_successful": "Привязка обновлена."
+    },
+    "create_entry": {
+      "linked": "Ваш внешний адрес\n\n[{url}]({url})\n\nПодключение может занять до минуты. Ссылку можно снова открыть в настройках HA Remote."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "enabled": "Разрешить удалённый доступ"
+        }
+      },
+      "linked": {
+        "description": "Ваш внешний адрес\n\n[{url}]({url})",
+        "data": {
+          "enabled": "Разрешить удалённый доступ"
+        }
+      }
+    }
+  }
+}
